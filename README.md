@@ -1,25 +1,21 @@
-# JARVIS Local AI vNext
+# AURA — Personal Voice Assistant (v1)
 
-This source package is an incremental upgrade of the working Jarvis Android project.
+Voice-first Android assistant. Bina API key, bilkul free.
 
-## Included
-- Persistent multi-session local chat history.
-- History panel that opens/selects previous conversations.
-- New Chat creates a separate session.
-- Copy message and Copy Code actions.
-- Lightweight Markdown-style headings/bullets and fenced-code rendering.
-- Local memory for name and explicit remembered facts.
-- Command router for deterministic phone actions (apps, Settings, timer, time/date, battery, volume, web search).
-- Agent router for Command, Memory, Code, Study, Web and Local AI modes.
-- JARVIS persona/context prompt with recent conversation + local memory.
-- Background voice service with persistent notification, TTS, wake-word recognition and continuous re-listening without launching a new UI popup for every phrase.
-- Custom notification layout with Open, Voice/Pause and Stop actions.
-- Existing bundled Llama 3.2 1B Q4_0 local model workflow retained.
+## Kya chalta hai v1 me
+- Mic dabao, Hindi/Hinglish bolo — AURA sunti hai (SpeechRecognizer)
+- AURA bolke jawab deti hai (TextToSpeech)
+- App kholo: "YouTube kholo", "WhatsApp kholo", "Instagram kholo", "Camera kholo", "Settings kholo"
+- "Torch on/off karo"
+- "Alarm lagao 7 baje" / "Timer lagao 5 minute"
+- "Time kya hai", "Date kya hai"
+- Memory: "Yaad rakho mera dost Ram hai" phir "Mera dost kaun hai"
+- Mode: ON / SLEEP / OFF button
+- Avatar circle expressions: sunna, sochna, bolna, khush
 
-## Important Android limitation
-The background service uses Android SpeechRecognizer. It can provide a continuous standby loop, but a truly system-level always-on hotword assistant that survives all Android restrictions should ultimately be migrated to Android VoiceInteractionService and selected as the device's default digital assistant. This package does not pretend that a generic foreground service is equivalent to that system role.
+## Sach
+v1 ka dimaag local rule-based hai, online AI nahi. Jo command samajh nahi aati, AURA saaf bolti hai.
+Online AI aur "Hey AURA" wake word agle version me.
 
-## Build
-GitHub Actions downloads the official llama.cpp Android project and the bundled GGUF model, injects this app source, and builds an arm64 debug APK.
-
-The package does not contain the large GGUF file itself.
+## Install
+GitHub Actions > latest Build AURA APK run > Artifacts > AURA-APK download > unzip > app-debug.apk phone me install. Mic permission Allow karo.
